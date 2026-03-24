@@ -1,0 +1,12 @@
+[package]
+name = "solami-sdk-examples"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+dotenvy = "0.15.7"
+solami = "*"
+solana-rpc-client-api = "3"
+solana-sdk = "3"
+futures-util = "0.3"
+tokio = { version = "1.50.0", features = ["full"] }
